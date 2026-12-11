@@ -1,0 +1,104 @@
+documents:
+  - id: nephrology
+    specialty: Nephrology
+    volume: "Volume I"
+    edition_year: "2019"
+    retrieved_on: "2026-12-10"
+    url: "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf"
+    stop_markers:
+      - "INTRODUCTION"
+      - "ADVISORY COMMITTEE"
+      - "EXPERT GROUPS"
+      - "CONTRIBUTORS"
+      - "Scan to access"
+    workflows:
+      - id: aki
+        title_regex: "ACUTE KIDNEY INJURY"
+        icd_codes: ["GB60", "N17"]
+        pages: [6, 6]
+      - id: ckd
+        title_regex: "CHRONIC KIDNEY DISEASE"
+        icd_codes: ["GB61", "N18"]
+        pages: [7, 7]
+      - id: glomerular_diseases
+        title_regex: "GLOMERULAR DISEASES"
+        icd_codes: ["N005.9"]
+        pages: [8, 8]
+      - id: uti
+        title_regex: "TYPES OF UTI|UNCOMPLICATED UTI"
+        icd_codes: []
+        pages: [9, 9]
+      - id: hemodialysis
+        title_regex: "HEMODIALYSIS"
+        icd_codes: ["N005.9"]
+        pages: [10, 10]
+      - id: peritoneal_dialysis
+        title_regex: "PERITONEAL DIALYSIS"
+        icd_codes: []
+        pages: [11, 11]
+
+  - id: pulmonology
+    specialty: Pulmonology
+    volume: "Volume I"
+    edition_year: "2019"
+    retrieved_on: "2026-12-10"
+    url: "https://icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_all.pdf"
+    stop_markers:
+      - "ADVISORY COMMITTEE"
+      - "EXPERT GROUPS"
+      - "CONTRIBUTORS"
+      - "Scan to access"
+    workflows:
+      - id: ari
+        title_regex: "ACUTE RESPIRATORY INFECTION"
+        icd_codes: ["J22", "J18.9"]
+        pages: [8, 8]
+      - id: asthma
+        title_regex: "ASTHMA"
+        icd_codes: ["J45"]
+        pages: [9, 9]
+      - id: copd
+        title_regex: "CHRONIC OBSTRUCTIVE PULMONARY DISEASE"
+        icd_codes: ["J44.9"]
+        pages: [10, 10]
+      - id: respiratory_failure
+        title_regex: "RESPIRATORY FAILURE"
+        icd_codes: ["J96"]
+        pages: [11, 11]
+
+  - id: endocrinology
+    specialty: Endocrinology
+    volume: "Volume III"
+    edition_year: "2022"
+    retrieved_on: "2026-12-10"
+    url: "https://icmr.gov.in/icmrobject/uploads/STWs/1733214641_endocrinology.pdf"
+    stop_markers:
+      - "ADVISORY COMMITTEE"
+      - "EXPERT GROUPS"
+      - "CONTRIBUTORS"
+      - "Scan to access"
+    workflows:
+      - id: t1dm
+        title_regex: "DIABETES MELLITUS TYPE 1"
+        icd_codes: ["E10"]
+        pages: [8, 8]
+      - id: t2dm
+        title_regex: "DIABETES MELLITUS TYPE 2"
+        icd_codes: ["E11"]
+        pages: [9, 9]
+      - id: dka
+        title_regex: "DIABETIC KETOACIDOSIS"
+        icd_codes: ["E11.10"]
+        pages: [10, 10]
+      - id: fragility_fractures
+        title_regex: "FRAGILITY FRACTURES"
+        icd_codes: ["Z87.310"]
+        pages: [11, 11]
+      - id: hyponatremia
+        title_regex: "APPROACH TO HYPONATREMIA"
+        icd_codes: ["E87.1"]
+        pages: [12, 12]
+      - id: hypothyroidism
+        title_regex: "HYPOTHYROIDISM"
+        icd_codes: ["E03.9"]
+        pages: [13, 13]
